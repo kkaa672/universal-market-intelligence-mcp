@@ -1,0 +1,1 @@
+# universal-market-intelligence-mcp
